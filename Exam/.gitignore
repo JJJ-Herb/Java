@@ -1,0 +1,12 @@
+/target/
+logs/*.log
+logs/*.gz
+!logs/.gitkeep
+storage/videos/*
+!storage/videos/.gitkeep
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
